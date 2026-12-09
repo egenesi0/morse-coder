@@ -4,10 +4,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-![Last Commit](https://img.shields.io/github/last-commit/acrazypie/morsepy)
-![Stars](https://img.shields.io/github/stars/acrazypie/morsepy?style=social)
+![Last Commit](https://img.shields.io/github/last-commit/egenesi0/morse-coder)
+![Stars](https://img.shields.io/github/stars/egenesi0/morse-coder?style=social)
 
-[![Maintained by acrazypie](https://img.shields.io/badge/maintained%20by-acrazypie-9cf?logo=github&style=flat-square)](https://egenesio.com)
+[![Maintained by egenesi0](https://img.shields.io/badge/maintained%20by-egenesi0-9cf?logo=github&style=flat-square)](https://egenesio.com)
 
 A simple and lightweight Python library to encode and decode Morse code.  
 Supports letters, numbers, and punctuation symbols — perfect for small projects, learning, or creative experiments.
